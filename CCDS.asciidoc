@@ -1,3 +1,3 @@
 Welcome to my space.
-The purpose of this project is to create a wensite for a non-profit organisation called Centre Culturel et de Documentation Sahariènne situated in Ghardaia.
+The purpose of this project is to create a website for a non-profit organisation called Centre Culturel et de Documentation Sahariènne situated in Ghardaia (South of Algeria).
 The Center provides courses and language training to a wide range of people (Students, Workers, ...). It also have a rich library where people can loan books.
